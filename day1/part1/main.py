@@ -1,5 +1,5 @@
 def main():
-    lines = readLines("day1/input")
+    lines = readLines("day1/part1/input")
     print("day1:", calc(50, lines)[1])
 
 
